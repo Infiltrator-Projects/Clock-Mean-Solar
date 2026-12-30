@@ -2,11 +2,8 @@
 
 Local mean solar time follows a fictitious uniformly moving Sun. It retains longitude continuously, unlike a zone clock whose borders can follow political boundaries. East is positive. West is negative.
 
-The InfiltratorOS clock resource `mean-solar` implements the [Local Mean Solar Clock reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS clock resource `mean-solar` implements the rules in the [Local Mean Solar Clock manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify

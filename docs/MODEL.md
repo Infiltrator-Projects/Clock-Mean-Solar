@@ -1,6 +1,6 @@
 # Local Mean Solar Clock · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 Local mean solar time follows a fictitious uniformly moving Sun. It retains longitude continuously, unlike a zone clock whose borders can follow political boundaries. East is positive. West is negative.
 
