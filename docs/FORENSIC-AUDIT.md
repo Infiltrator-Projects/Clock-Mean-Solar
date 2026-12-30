@@ -1,3 +1,5 @@
+> Historical record from an earlier revision. Its test paths, dependencies and results belong to that revision. See the [current reference and test scope](reference/COVERAGE.md).
+
 # Review of 1.0.14
 
 Both display and timer use a single meridian correction rounded to microseconds. An exhaustive minute at one-millisecond intervals tests both settings, including the former 892 ms and 57,963 ms failures.
