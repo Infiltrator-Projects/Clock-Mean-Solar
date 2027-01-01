@@ -23,3 +23,7 @@ The portable resource is `build/Local Mean Solar Clock.so`. Use `make deb` in a 
 ## Model boundary
 
 This uniform approximation treats the input as the Greenwich reference. No time zone, equation of time, observed rotation correction or atmospheric parameter is added.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Clocks/Local Mean Solar.so` and `/System/Resources/Manuals/Clocks/Local Mean Solar.pdf`. The package identifier remains `clock-mean-solar`.
